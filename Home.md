@@ -2,5 +2,5 @@ This part is dedicated to show the difference between the run time in the follow
 * lode_file 
 * save_file
 * center
-* thortest_ path
+* shortest_ path
 * Tsp
