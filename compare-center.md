@@ -1,1 +1,2 @@
-a
+this is a compression between center in Ex2 written in java and center in Ex3 written in python  
+<img src="https://github.com/zeevfischer/Ex3_oop/blob/main/data/pics/cener%20compper.jpg" alt="G1" width="800" height="300"> 
