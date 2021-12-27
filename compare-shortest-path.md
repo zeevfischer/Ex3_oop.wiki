@@ -1,0 +1,2 @@
+this is a compression between shortest path in Ex2 written in java and center in Ex3 written in python  
+<img src="https://github.com/zeevfischer/Ex3_oop/blob/main/data/pics/shortest%20path%20compera.jpg" alt="" width="800" height="300">
