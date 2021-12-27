@@ -1,0 +1,2 @@
+this is a compression of Save file in Ex2 written in java and Save file in Ex3 written in python
+<img src="https://github.com/zeevfischer/Ex3_oop/blob/main/data/pics/save_compera.jpg" alt="" width="800" height="300">
