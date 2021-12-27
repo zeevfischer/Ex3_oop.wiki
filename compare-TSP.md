@@ -1,2 +1,2 @@
-
+this is a compression between TSP in Ex2 written in java and TSP in Ex3 written in python
 <img src="https://github.com/zeevfischer/Ex3_oop/blob/main/data/pics/TSP%20compare.jpg" alt="" width="800" height="300">
